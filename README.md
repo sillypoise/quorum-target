@@ -28,3 +28,4 @@ baseline, semantic grouping, absence of controls, and repeatable output. Browser
 and deployment behavior are not established by these checks.
 
 This baseline does not yet run the new procedural chain.
+Checked again from Quorum's terminal client on 2026-12-03.
