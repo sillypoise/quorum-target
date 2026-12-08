@@ -23,6 +23,10 @@ npm test
 npm run build
 ```
 
+## Running the tests
+
+Run `npm test` (`node --test tests/*.test.mjs` in package.json).
+
 The tests render the actual component with React's server renderer. They verify the three-book
 baseline, semantic grouping, absence of controls, and repeatable output. Browser layout, navigation,
 and deployment behavior are not established by these checks.
